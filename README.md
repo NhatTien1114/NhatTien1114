@@ -63,6 +63,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| [**Recurly (MonetizeApp)**](https://github.com/NhatTien1114/MonetizeApp) ([Backend](https://github.com/NhatTien1114/Monetize_Backend)) | A full-stack subscription & billing manager built with an Expo/React Native mobile client and a Spring Boot + MongoDB API, featuring custom Clerk JWT/MFA authentication, real-time spending analytics, interactive weekday renewal charts, and full subscription lifecycle management. | `React Native` `Expo` `TypeScript` `NativeWind` `Clerk` `Java 21` `Spring Boot` `MongoDB` |
 | [**Socia**](https://github.com/NhatTien1114/socia) | A social messaging application with a Spring Boot backend featuring JWT authentication, friend requests, direct conversations, paginated message history, and real-time messaging via WebSocket/STOMP. | `Java 21` `Spring Boot` `Spring Security` `Spring Data JPA` `MySQL` `WebSocket` |
 | [**TeaSound Backend**](https://github.com/NhatTien1114/teasound-music-player-backend) | A Spring Boot REST API for a music application, with JWT authentication, role-based authorization, and APIs for songs, artists, playlists, comments, and listening history. | `Java 17` `Spring Boot` `Spring Security` `Spring Data JPA` `MySQL` `MapStruct` |
 
