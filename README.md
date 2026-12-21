@@ -20,7 +20,7 @@
 - 🚀 I'm working toward a career as a **Java Backend Developer**, with **Spring Boot** at the center of my learning journey.
 - 💡 I enjoy turning application requirements into **REST APIs, business logic, and well-structured databases**, and understanding how each piece works together.
 - 🌱 I'm deepening my knowledge of **Spring Security, Spring Data JPA, and MySQL** through hands-on projects like **Socia** and **TeaSound**.
-- 📫 Reach me at **nhattien1408.work@gmail.com**
+- 📫 Reach me at **tnntien14.work@gmail.com**
 
 ---
 
