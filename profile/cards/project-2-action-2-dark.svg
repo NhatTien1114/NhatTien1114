@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="315" height="91" viewBox="0 0 315 91" role="img" style="--phase:2.4s;--primary:#3B82F6;--accent:#7CC4FA;--shine:#CFE8FF">
+<title>Socia — Live Demo</title>
+<style>@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAP8AA8AAAAAB/gAAAOjAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVDYAbBEICoRMg14LGAABNgIkAywEIAWEXgcgG20GyJ6DceNc4uRSWhFRZMvaYvXyQYmH//Yz75v5oT8lAgcEiiRJsgsuqypUjq9tHaAwiKoVpnZzpFPvA1gGhdDmd6UAkyq/gN4hnDoR4cRziMbS1m7t2v4HSC8b+dPfT/2xxAJJktEMd6N3n7a2n7goSso+342g67ypQAo/DXQDmvCG6SUP0sUXERgDSJJQCS0tIVCbYw+0r6CsDkJU0BcEasvE8pt4d9Mtvs+EdbCErNKlIAACSd1MCo4uj8tgj10AiQ6lGdYe2QPguQUG8v/RJczfE2sWAOp9WwVpWfqKBQKF0JYwBcISfvckuQ8B12/zOlovJFlIMQEgQELGFP4CUwS4BEyygb9kgTxlCIWBGuhL9xvcR+9dd8UlF50uoF8M0dd4UMA0oOABPmLMC8hC6hOFdBFiTN2cVdcrJq0bO6Y0ysjyMqSBpaWwC+FHVlEeXAmrB2ZWY13rrqygGFxdHfcYY+ANISd3l3n6Vrx5Iaw7By4WVHIdY1Ox3KvMGFycicOmXGuq8+Djuvsww4GARbxfajiyiAS2/3kuhzdfejXzypvZreFt2uFPMfi5jHw08Pjk14USFXPe/K35HMnHlLSp7Wx2pmcrjk9h20H92m+yOiR19hEn7so6nrW9izjz8r21exLqkrhnnhSq967JH67dmbefO34Av2C3/wEnbnytfajM+PD8BryML9ryz7IsIcVakM5H/7JsS3KwZVl3pN7eEzt2XN97s6G37zqCJsbB6vZ+rwN35RzOQQBS+QUCFmYfgQQ2EOclfNhz0el46DmMH8GfRzGDesP1dRt3r5tQGwbexkDScMxZJuJcTMy5COYspGUC0VRPFAInQFqbJ0BI26rff7e+7lyf9j8k53/w7e39yyr669xfrh+ZLg3Na0og+NkAggnB6JYGgPiG0jW0YENlBKtwCbfCgptw0icBfggU97U91Dxmuyyh6Mqi6uBxzKhUYZ3fqmSc76psh+ul1bSqYZZDqqY1mpTjbBMZEYwxDcLjufWtJgjDGZSBZyrWh6dTCBoRComsL2JDH59eLAuLXoIeCp8+vVL1UuhSUT0kFpUKlClB9MnRg6cw9SpHmagUtQiDIgel82pA9ByBTXoZdqmo3sZWNB+nRA7uSLimN0k/Ha9nk43h6pnkXJTPsJ478DPsrBHFqOvAJI/jqCo9mV9FCFuZbP13yVA9iyrH3ysjUSapfgdNDwLKYHFBrZY7sCfw5+vWHzsQAAAA) format('woff2')}
+text{font:600 1em 'JetBrains Mono',monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+ .pop,.flip,.drop,.draw,.light,.rise,.spark{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out calc(var(--d,0s) - var(--phase)) infinite both}
+ .flip{animation-name:flip}.drop{animation-name:drop}.rise{animation-name:rise}
+ .draw{animation-name:draw;transform-origin:top}.light{animation-name:light}.spark{animation-name:spark}
+}
+@keyframes pop{0%,84%,100%{opacity:0;transform:scale(.12)}1.5%{opacity:1;transform:scale(1.08)}2.6%,81%{opacity:1;transform:scale(1)}}
+@keyframes rise{0%,84%,100%{opacity:0;transform:translateY(7px)}3%,81%{opacity:1;transform:none}}
+@keyframes flip{0%,84%,100%{opacity:0;transform:perspective(450px) rotateY(-89deg)}4%,81%{opacity:1;transform:none}}
+@keyframes drop{0%,84%,100%{opacity:0;transform:translateY(-24px)}1.8%,81%{opacity:1;transform:none}}
+@keyframes draw{0%,84%,100%{transform:scaleY(0)}4%,81%{transform:scaleY(1)}}
+@keyframes light{0%,84%,100%{opacity:0;transform:scale(.4)}2%,81%{opacity:1;transform:none}2%,9%,16%,81%{fill:var(--primary)}12%{fill:var(--shine)}}
+@keyframes spark{0%,84%,100%{opacity:0}2%,81%{opacity:1}0%,6%{fill:var(--shine)}10%,81%{fill:var(--accent)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="-314" y="-32" width="628" height="122" rx="22" fill="#0D1321" stroke="#1E3159" stroke-width="2"/>
+<g class="rise" style="--d:0.930s"><rect x="9" y="2" width="176" height="54" rx="11" fill="#14203B" stroke="#255EC4" stroke-width="1.5"/><path transform="translate(29.200000000000003 16)" d="M12 4H3v17h17v-9 M13 2h9v9 M22 2 10 14" stroke="#F1F5FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="62.2" y="36" text-anchor="start" fill="#F1F5FF" style="font-size:19px">Live Demo</text></g>
+</svg>

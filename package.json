@@ -1,0 +1,21 @@
+{
+  "name": "nhattien1114-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "check": "node profile/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@xmldom/xmldom": "^0.9.8",
+    "sharp": "^0.34.2",
+    "simple-icons": "^15.10.0",
+    "subset-font": "^2.5.0"
+  }
+}

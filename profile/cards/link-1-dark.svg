@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="100" viewBox="0 0 300 100" role="img" style="--phase:2.4s;--primary:#3B82F6;--accent:#7CC4FA;--shine:#CFE8FF">
+<title>Portfolio</title>
+<style>@font-face{font-family:'JetBrains Mono';font-weight:600;src:url(data:font/woff2;base64,d09GMgABAAAAAAPUAA8AAAAAB6wAAAN6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVDYAZBEICoQEgyoLFgABNgIkAygEIAWEXgcgGzMGyC4C40a+xILQrLawksmizmmlXy4owfP9fum59/2ldwPAKhMJxCVLYDt+v91VJdCd6BILGQRbTTb78+vqzVEJmqVP0qz/6u/ooARVuZ1DAkOBQzwCam37glkp14hiiaGKZaYzRKvWrhRCKtb/ALFlCyn/56+pF+kHdvdIjs54dPu0tV7SqJKSooCOYKlr/yIDq7DhcGC6Nx1zVXQleMhYJGYi0uURJgKyAIAQcQJiJQle1YZDzMcbOyFMAMgIMOQWUgHPJpwozgcxAI8RpJegiGBoZAmYWS8HjMkgoEhArTib6RkAv1jjss/ZFu4jrXVAvE93oUEPoE4wIeIUFCFAk4DbTSdHgNtnykO0EMoRmuQBgABQ4ECRjuDHgywC8sQJBIvsEA+Mwf0lPuteeeG5px57lEAcIX/lAvAAikbrM+ATkFW/Deq0hACCAzUSRT63IKekMMoilt7e5r615b06S+9KuOO9OS8m4a4ZPq6C8amJEsjmErLjzo7M0iD53YzLh/9leDcFreaF9Ptt34ZPrSG5bhHD9uGTC6/ZaSMVt00suTBpxt14dwZ+LsfxneS3xb8/bmfnWyrL860ou3Y2bXE2u7QkK6e0OHsWXsMXd3a7qwfam08cR8l/5fvvO7sh88fHlVWUeHN9B+Z6zUpVU+bLm9syTYY4/QyBqjx2zZQzWr5anjNqNVVVWy5i2RphOXtb5k7Oau52puk0dzXnDK4EjNKEpX3N/U19Ng8lnUzPXTOaZnL6wbno6mxI20Jbe/f2vm7vVA+yNxGoXpJ1UrAhkWwIyHXQQBCISnSIAzAPtOvyIID2g9nxXetI7PR/3LnfwOHG6xdce7D2Z0+mQS9py6IUgOB36k03hLMiDwgY9DLY34OtROawzWQqWU+av0kLOCYB3n3i3hHNwHMUmBSO5Angm5RNEG3+QeU4AqffYW9gQ0SFeYhq1avkaCesEshS0shc1v+bPCLAMsyL4lOHQ/FALHrYIA5OHCcOx4+VT0eHZcFA/DgsLRbioYUxHHRaVGtUz4ZTjkFBfFhNMB9Mo4ONF1IO87DqZsN0ZD5KMtIyMjCM8StQr1xBJtm+mAPPg8KE4uSuTrZWwPwmMRWkSUZ6MkmdgrS1kWe2YjjtYmOJ2mX4Ki2McXmSq9V2QOb7eGZaFpiX7oNRdRUkFAKhb5kxAgQAAAA=) format('woff2')}
+text{font:600 1em 'JetBrains Mono',monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+ .pop,.flip,.drop,.draw,.light,.rise,.spark{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-out calc(var(--d,0s) - var(--phase)) infinite both}
+ .flip{animation-name:flip}.drop{animation-name:drop}.rise{animation-name:rise}
+ .draw{animation-name:draw;transform-origin:top}.light{animation-name:light}.spark{animation-name:spark}
+}
+@keyframes pop{0%,84%,100%{opacity:0;transform:scale(.12)}1.5%{opacity:1;transform:scale(1.08)}2.6%,81%{opacity:1;transform:scale(1)}}
+@keyframes rise{0%,84%,100%{opacity:0;transform:translateY(7px)}3%,81%{opacity:1;transform:none}}
+@keyframes flip{0%,84%,100%{opacity:0;transform:perspective(450px) rotateY(-89deg)}4%,81%{opacity:1;transform:none}}
+@keyframes drop{0%,84%,100%{opacity:0;transform:translateY(-24px)}1.8%,81%{opacity:1;transform:none}}
+@keyframes draw{0%,84%,100%{transform:scaleY(0)}4%,81%{transform:scaleY(1)}}
+@keyframes light{0%,84%,100%{opacity:0;transform:scale(.4)}2%,81%{opacity:1;transform:none}2%,9%,16%,81%{fill:var(--primary)}12%{fill:var(--shine)}}
+@keyframes spark{0%,84%,100%{opacity:0}2%,81%{opacity:1}0%,6%{fill:var(--shine)}10%,81%{fill:var(--accent)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="298" height="98" rx="22" fill="#0D1321" stroke="#1E3159" stroke-width="2"/>
+<g class="flip" style="--d:0.080s"><g transform="translate(49.10000000000001 31) scale(1.5833333333333333)" fill="none" stroke="#7CC4FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9.5"/>
+      <ellipse cx="12" cy="12" rx="4.2" ry="9.5"/>
+      <path d="M2.8 9h18.4M2.8 15h18.4"/>
+    </g></g><g class="rise" style="--d:0.210s"><text x="105.10000000000001" y="60" text-anchor="start" fill="#F1F5FF" style="font-size:27px">Portfolio</text></g>
+</svg>

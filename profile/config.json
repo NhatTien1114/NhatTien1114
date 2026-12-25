@@ -1,0 +1,131 @@
+{
+  "username": "NhatTien1114",
+  "name": "Tống Nguyễn Nhật Tiên",
+  "pixelName": "NHAT TIEN",
+  "role": "Final-year CS Student & Aspiring Java Backend Developer",
+  "location": "Ho Chi Minh City, Vietnam",
+  "portfolio": "https://my-portfolio-nhattien1114s-projects.vercel.app/",
+  "timeZone": "Asia/Ho_Chi_Minh",
+  "about": [
+    "Final-year Computer Science student at Industrial University of HCMC (IUH).",
+    "Working toward a Java Backend Developer career, with Spring Boot at the center.",
+    "Turning requirements into clean REST APIs, business logic, and scalable databases.",
+    "Deepening Spring Security, Spring Data JPA, and MySQL via Socia & TeaSound."
+  ],
+  "stack": [
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "Spring",
+    "Next.js",
+    "React Native",
+    "SQL Server",
+    "MongoDB",
+    "MySQL",
+    "Maven",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Clerk",
+    "CodeRabbit",
+    "PostHog",
+    "Figma",
+    "Postman"
+  ],
+  "projects": [
+    {
+      "name": "Recurly (MonetizeApp)",
+      "badge": "MOBILE + API",
+      "icon": "billing",
+      "description": "Full-stack subscription & billing manager built with Expo/React Native and a Spring Boot + MongoDB API.",
+      "role": "Full-stack Developer",
+      "stack": "React Native, Expo, TypeScript, Java 21, MongoDB",
+      "status": "Active · Clerk JWT/MFA & analytics",
+      "actions": [
+        {
+          "label": "Mobile App",
+          "url": "https://github.com/NhatTien1114/MonetizeApp"
+        },
+        {
+          "label": "Backend API",
+          "url": "https://github.com/NhatTien1114/Monetize_Backend"
+        }
+      ]
+    },
+    {
+      "name": "Socia",
+      "badge": "REAL-TIME CHAT",
+      "icon": "chat",
+      "description": "Social messaging platform with friend requests, direct & group chats, image sharing and real-time delivery.",
+      "role": "Backend & Full-stack",
+      "stack": "Java 21, Spring Boot, MySQL, React, STOMP",
+      "status": "Live demo · WebSocket & JWT",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NhatTien1114/socia"
+        },
+        {
+          "label": "Live Demo",
+          "url": "https://socia-two.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "TeaSound",
+      "badge": "MUSIC APP",
+      "icon": "music",
+      "description": "Music streaming application with a Spring Boot REST API for songs, artists, playlists and listening history.",
+      "role": "Backend Developer",
+      "stack": "Java 17, Spring Security, JPA, MySQL, MapStruct",
+      "status": "Completed · Role-based JWT API",
+      "actions": [
+        {
+          "label": "Backend API",
+          "url": "https://github.com/NhatTien1114/teasound-music-player-backend"
+        },
+        {
+          "label": "Frontend",
+          "url": "https://github.com/NhatTien1114/teasound-music-player-frontend"
+        }
+      ]
+    },
+    {
+      "name": "Ucademy",
+      "badge": "E-LEARNING",
+      "icon": "book",
+      "description": "Online learning web platform built with Next.js and TypeScript for browsing courses, lessons and progress.",
+      "role": "Full-stack Developer",
+      "stack": "Next.js, TypeScript, Tailwind CSS",
+      "status": "Live demo · Deployed on Vercel",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/NhatTien1114/nextjs-e-learning"
+        },
+        {
+          "label": "Live Demo",
+          "url": "https://ucademy-nhattien1114s-projects.vercel.app"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "Portfolio",
+      "url": "https://my-portfolio-nhattien1114s-projects.vercel.app/"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/NhatTien1114"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/nhattien1114/"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:tnntien14.work@gmail.com"
+    }
+  ]
+}
