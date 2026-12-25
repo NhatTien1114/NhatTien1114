@@ -8,13 +8,11 @@ const files = (await readdir(new URL('cards/', import.meta.url))).filter(f => f.
 const readme = await read('../README.md');
 const config = JSON.parse(await read('config.json'));
 
-const expectedLinks = [config.portfolio];
-for (let i = 0; i < config.projects.length; i += 2) {
-  const pair = config.projects.slice(i, i + 2);
-  expectedLinks.push(...pair.map(project => project.actions.find(a => a.url)?.url).filter(Boolean));
-  expectedLinks.push(...pair.flatMap(project => project.actions.map(a => a.url)).filter(Boolean));
-}
-expectedLinks.push(...config.links.map(item => item.url));
+const expectedLinks = [
+  config.portfolio,
+  ...config.projects.map(project => project.actions.find(a => a.url)?.url).filter(Boolean),
+  ...config.links.map(item => item.url),
+];
 
 assert.deepEqual(
   [...readme.matchAll(/<a href="([^"]+)"><picture>/g)].map(m => m[1].replaceAll('&amp;', '&')),
@@ -26,7 +24,7 @@ const pictures = [
     /<picture><source media="\(prefers-color-scheme: dark\)" srcset="profile\/cards\/([\w-]+)-dark.svg"><img(?: align="top")? width="(\d+(?:\.\d+)?)%" src="profile\/cards\/\1-light.svg" alt="([^"]+)"><\/picture>/g
   ),
 ];
-assert.equal(pictures.length, 13 + 3 * config.projects.length, 'Each card needs both themes and alt text');
+assert.equal(pictures.length, 13 + config.projects.length, 'Each card needs both themes and alt text');
 assert.deepEqual(
   files.sort(),
   pictures.flatMap(([, id]) => [id + '-dark.svg', id + '-light.svg']).sort()
@@ -36,12 +34,10 @@ for (const [, id, width] of pictures) {
   const isProject = /^project-\d+$/.test(id);
   const size = id.startsWith('link-')
     ? 300
-    : id.includes('-action-')
-      ? 315
-      : isProject || ['stats', 'languages'].includes(id)
-        ? 630
-        : 1280;
-  assert.equal(+width, { 300: 23, 315: 24.5, 630: 49, 1280: 100 }[size]);
+    : isProject || ['stats', 'languages'].includes(id)
+      ? 630
+      : 1280;
+  assert.equal(+width, { 300: 23, 630: 49, 1280: 100 }[size]);
 
   for (const theme of ['light', 'dark']) {
     const file = `${id}-${theme}.svg`;
