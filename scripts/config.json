@@ -1,0 +1,60 @@
+{
+  "username": "NhatTien1114",
+  "name": "Tống Nguyễn Nhật Tiên",
+  "bigTitle": "NHAT TIEN",
+  "monogram": "NT",
+  "role": "Final-year CS Student & Aspiring Java Backend Developer",
+  "location": "Ho Chi Minh City, Vietnam",
+  "portfolio": "https://my-portfolio-nhattien1114s-projects.vercel.app/",
+  "linkedin": "https://www.linkedin.com/in/nhattien1114/",
+  "email": "tnntien14.work@gmail.com",
+  "about": [
+    "Final-year Computer Science student at Industrial University of HCMC (IUH).",
+    "Working toward a Java Backend Developer career, Spring Boot at the center.",
+    "I turn requirements into REST APIs, business logic and clean databases.",
+    "Deepening Spring Security, Spring Data JPA and MySQL via Socia & TeaSound."
+  ],
+  "stack": [
+    ["Java", "openjdk"], ["JavaScript", "javascript"], ["TypeScript", "typescript"],
+    ["Spring", "spring"], ["Next.js", "nextdotjs"], ["React Native", "react"],
+    ["SQL Server", "db"], ["MongoDB", "mongodb"], ["MySQL", "mysql"],
+    ["Maven", "apachemaven"], ["Git", "git"], ["GitHub", "github"],
+    ["Docker", "docker"], ["Clerk", "clerk"], ["CodeRabbit", "coderabbit"],
+    ["PostHog", "posthog"], ["Figma", "figma"], ["Postman", "postman"]
+  ],
+  "projects": [
+    {
+      "name": "Recurly (MonetizeApp)",
+      "badge": "MOBILE + API",
+      "description": "A full-stack subscription and billing manager: Expo/React Native app with a Spring Boot + MongoDB API.",
+      "rows": [
+        ["FEATURES", "Clerk JWT/MFA auth, spending analytics, renewal charts"],
+        ["STACK", "React Native, Expo, TypeScript, Java 21, MongoDB"]
+      ],
+      "actions": [
+        ["Mobile App", "https://github.com/NhatTien1114/MonetizeApp"],
+        ["Backend API", "https://github.com/NhatTien1114/Monetize_Backend"]
+      ]
+    },
+    {
+      "name": "Socia",
+      "badge": "REAL-TIME CHAT",
+      "description": "A social messaging app with friend requests, direct and group chats, image sharing and real-time delivery.",
+      "rows": [
+        ["FEATURES", "JWT auth, WebSocket/STOMP, read receipts, presence"],
+        ["STACK", "Java 21, Spring Boot, MySQL, React, React Native"]
+      ],
+      "actions": [["View on GitHub", "https://github.com/NhatTien1114/socia"]]
+    },
+    {
+      "name": "TeaSound Backend",
+      "badge": "REST API",
+      "description": "A Spring Boot REST API for a music application: songs, artists, playlists, comments and listening history.",
+      "rows": [
+        ["FEATURES", "JWT auth, role-based authorization, pagination"],
+        ["STACK", "Java 17, Spring Security, Spring Data JPA, MySQL, MapStruct"]
+      ],
+      "actions": [["View on GitHub", "https://github.com/NhatTien1114/teasound-music-player-backend"]]
+    }
+  ]
+}
