@@ -1,3 +1,5 @@
 node_modules/
 profile/data/
+.vercel/
+public/
 .DS_Store

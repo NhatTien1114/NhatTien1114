@@ -44,12 +44,18 @@ export const fit = (value, width, max) => Math.min(max, Math.floor(width / (0.61
 
 const fonts = new Map();
 const require = createRequire(import.meta.url);
+const FONT_FILES = {
+  latin: require.resolve('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-600-normal.woff2'),
+  'latin-ext': require.resolve('@fontsource/jetbrains-mono/files/jetbrains-mono-latin-ext-600-normal.woff2'),
+  vietnamese: require.resolve('@fontsource/jetbrains-mono/files/jetbrains-mono-vietnamese-600-normal.woff2'),
+};
 
 async function fontFace(chars, range) {
   if (!chars) return '';
   const key = range + chars;
   if (!fonts.has(key)) {
-    const file = require.resolve(`@fontsource/jetbrains-mono/files/jetbrains-mono-${range}-600-normal.woff2`);
+    const file = FONT_FILES[range];
+    if (!file) throw new Error(`Unsupported font range: ${range}`);
     const font = await subsetFont(await readFile(file), chars, {
       targetFormat: 'woff2',
       keepFeatures: [],

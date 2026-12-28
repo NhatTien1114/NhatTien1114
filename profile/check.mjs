@@ -19,18 +19,36 @@ assert.deepEqual(
   expectedLinks
 );
 
-const pictures = [
-  ...readme.matchAll(
-    /<picture><source media="\(prefers-color-scheme: dark\)" srcset="profile\/cards\/([\w-]+)-dark.svg"><img(?: align="top")? width="(\d+(?:\.\d+)?)%" src="profile\/cards\/\1-light.svg" alt="([^"]+)"><\/picture>/g
-  ),
-];
+const DYNAMIC_CARDS = new Set(['commits', 'stats', 'languages', 'streak']);
+const apiBase = config.apiBaseUrl?.trim().replace(/\/+$/, '') || '';
+
+const picturePattern =
+  /<picture><source media="\(prefers-color-scheme: dark\)" srcset="([^"]+)"><img(?: align="top")? width="(\d+(?:\.\d+)?)%" src="([^"]+)" alt="([^"]+)"><\/picture>/g;
+
+const pictures = [...readme.matchAll(picturePattern)].map(([, darkSrc, width, lightSrc, alt]) => {
+  const localMatch = darkSrc.match(/^profile\/cards\/([\w-]+)-dark\.svg$/);
+  if (localMatch) {
+    const id = localMatch[1];
+    assert.equal(lightSrc, `profile/cards/${id}-light.svg`, `Mismatched light src for ${id}`);
+    assert.ok(!(apiBase && DYNAMIC_CARDS.has(id)), `Expected live URL for dynamic card ${id}`);
+    return [id, width, alt];
+  }
+  assert.ok(apiBase, `Unexpected non-local card URL when apiBaseUrl is unset: ${darkSrc}`);
+  const escapedBase = apiBase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const liveMatch = darkSrc.match(new RegExp(`^${escapedBase}/api/card\\?id=([\\w-]+)&amp;theme=dark$`));
+  assert.ok(liveMatch, `Unexpected dark card URL: ${darkSrc}`);
+  const id = liveMatch[1];
+  assert.ok(DYNAMIC_CARDS.has(id), `Only dynamic cards should use live API URL: ${id}`);
+  assert.equal(lightSrc, `${apiBase}/api/card?id=${id}&amp;theme=light`, `Mismatched live light URL for ${id}`);
+  return [id, width, alt];
+});
 assert.equal(pictures.length, 13 + config.projects.length, 'Each card needs both themes and alt text');
 assert.deepEqual(
   files.sort(),
-  pictures.flatMap(([, id]) => [id + '-dark.svg', id + '-light.svg']).sort()
+  pictures.flatMap(([id]) => [id + '-dark.svg', id + '-light.svg']).sort()
 );
 
-for (const [, id, width] of pictures) {
+for (const [id, width] of pictures) {
   const isProject = /^project-\d+$/.test(id);
   const size = id.startsWith('link-')
     ? 300

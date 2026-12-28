@@ -1,7 +1,6 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { branchCommits, fetchActivity, recentCommits } from './activity.mjs';
-import { fetchAvatar } from './avatar.mjs';
 
 const page = 'pageInfo { hasNextPage endCursor }';
 const languageFields = `edges { size node { name } } ${page}`;
@@ -150,7 +149,7 @@ export async function fetchProfileGraphQL(username, token, request = fetch) {
   };
 }
 
-async function fetchPublicContributions(username, request = fetch) {
+export async function fetchPublicContributions(username, request = fetch) {
   const response = await request(`https://github.com/users/${encodeURIComponent(username)}/contributions`, {
     headers: { 'User-Agent': 'profile-cards' },
     signal: AbortSignal.timeout(20000),
@@ -232,6 +231,7 @@ export async function fetchProfilePublic(username, request = fetch) {
 }
 
 async function main() {
+  const { fetchAvatar } = await import('./avatar.mjs');
   const token = process.env.GITHUB_TOKEN?.trim() ?? '';
   const { username } = JSON.parse(await readFile(new URL('./config.json', import.meta.url), 'utf8'));
   const [data, avatar, events] = await Promise.all([
@@ -240,12 +240,14 @@ async function main() {
     fetchActivity(username, token),
   ]);
   data.recent = recentCommits(data.recent, events);
+  const fallback = { ...data };
   data.avatar = avatar.toString('base64');
   const directory = new URL('./data/', import.meta.url);
   await mkdir(directory, { recursive: true });
   const temp = new URL(`github-${process.pid}.tmp`, directory);
   await writeFile(temp, JSON.stringify(data, null, 2) + '\n');
   await rename(temp, new URL('github.json', directory));
+  await writeFile(new URL('./fallback.json', import.meta.url), JSON.stringify(fallback, null, 2) + '\n');
   console.log(
     `Fetched ${data.days.length} calendar days, ${data.totalContributions} contributions, ` +
     `${data.repos} repos, ${data.stars} stars for @${username} (${token ? 'GraphQL' : 'Public API'}).`

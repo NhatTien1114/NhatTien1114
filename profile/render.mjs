@@ -7,10 +7,21 @@ import { projectHeading, project } from './projects.mjs';
 
 const here = path => new URL(path, import.meta.url);
 const json = async path => JSON.parse(await readFile(here(path), 'utf8'));
+const DYNAMIC_CARDS = new Set(['commits', 'stats', 'languages', 'streak']);
+const LIVE_ALTS = {
+  commits: 'Recent public commits — live from GitHub',
+  stats: 'GitHub stats — live from GitHub',
+  languages: 'Languages by repository bytes — live from GitHub',
+  streak: 'Contribution streak — live from GitHub',
+};
 
 const config = await json('config.json');
 if (!config.projects.length || config.links.length !== 4) {
   throw new Error('Set projects and four links in profile/config.json.');
+}
+const apiBase = config.apiBaseUrl?.trim().replace(/\/+$/, '') || '';
+if (apiBase && !['https:', 'http:'].includes(new URL(apiBase).protocol)) {
+  throw new Error('Invalid apiBaseUrl in profile/config.json.');
 }
 
 const data = await json('data/github.json');
@@ -80,9 +91,13 @@ for (const { cards, quickLinks } of rows) {
     if (href && !['https:', 'mailto:'].includes(new URL(href).protocol)) {
       throw new Error('Invalid link for ' + id);
     }
+    const isDynamic = Boolean(apiBase && DYNAMIC_CARDS.has(id));
+    const darkSrc = isDynamic ? `${apiBase}/api/card?id=${id}&amp;theme=dark` : `profile/cards/${id}-dark.svg`;
+    const lightSrc = isDynamic ? `${apiBase}/api/card?id=${id}&amp;theme=light` : `profile/cards/${id}-light.svg`;
+    const pictureAlt = isDynamic ? LIVE_ALTS[id] : alt;
     const image =
-      `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${id}-dark.svg">` +
-      `<img${isProject ? ' align="top"' : ''} width="${width}%" src="profile/cards/${id}-light.svg" alt="${xml(alt)}"></picture>`;
+      `<picture><source media="(prefers-color-scheme: dark)" srcset="${darkSrc}">` +
+      `<img${isProject ? ' align="top"' : ''} width="${width}%" src="${lightSrc}" alt="${xml(pictureAlt)}"></picture>`;
     pictures.push(href ? `<a href="${xml(href)}">${image}</a>` : image);
   }
   const suffix = quickLinks ? `<br>\n  <sub>${quickLinks}</sub>\n</p>` : '\n</p>';

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node -e \"require('fs').mkdirSync('public',{recursive:true})\"",
+  "outputDirectory": "public",
+  "functions": {
+    "api/card.js": {
+      "includeFiles": "{profile/config.json,profile/fallback.json,node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-*-600-normal.woff2}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/cards/:id-:theme.svg",
+      "destination": "/api/card?id=:id&theme=:theme"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://github.com/NhatTien1114",
+      "permanent": false
+    }
+  ]
+}

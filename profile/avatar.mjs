@@ -1,10 +1,10 @@
-import sharp from 'sharp';
 import { motion, square, themes } from './svg.mjs';
 
 export async function fetchAvatar(username, request = fetch) {
   if (!/^[a-z\d](?:[a-z\d-]{0,37}[a-z\d])?$/i.test(username)) {
     throw new Error('Invalid GitHub username for avatar.');
   }
+  const { default: sharp } = await import('sharp');
   const response = await request(`https://avatars.githubusercontent.com/${username}?s=512`, {
     signal: AbortSignal.timeout(15000),
   });
@@ -52,6 +52,7 @@ function background(data) {
 }
 
 export async function avatarPixels(buffer) {
+  const { default: sharp } = await import('sharp');
   const data = await sharp(buffer)
     .resize(side, side, { fit: 'contain', background: '#00000000' })
     .toColourspace('srgb')

@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/commits-dark.svg"><img width="100%" src="profile/cards/commits-light.svg" alt="Recent public commits — f6b772d LeetCodeJourney / main — runtime (2ms, beats 5.07%) memory (43.48mb, beats 83.62%) (25 Dec 2026 14:05 GMT+7). c8b23e4 LeetCodeJourney / main — runtime (3ms, beats 79.73%) memory (45.12mb, beats 5.75%) (24 Dec 2026 23:23 GMT+7). 777447f LeetCodeJourney / main — runtime (19ms, beats 87.54%) memory (42.84mb, beats 100%) (23 Dec 2026 23:03 GMT+7). 9c2c3a7 LeetCodeJourney / main — runtime (5ms, beats 48.90%) memory (45.88mb, beats 97.88%) (23 Dec 2026 22:23 GMT+7). 1c734bb MonetizeApp / main — Merge pull request #11 from NhatTien1114/dev (22 Dec 2026 00:09 GMT+7). 0b7fd19 MonetizeApp / main — feat(i18n): add Vietnamese and English language switcher with flag icons in Settings (22 Dec 2026 00:08 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/commits-dark.svg"><img width="100%" src="profile/cards/commits-light.svg" alt="Recent public commits — 307bad3 teasound-music-player-backend / main — feat(backend): add unified search, album management, and artist profile APIs (26 Dec 2026 23:35 GMT+7). 00b556e teasound-music-player-frontend / main — feat(frontend): implement live smart search, artists directory, and artist profile page (26 Dec 2026 23:34 GMT+7). 4123e0d LeetCodeJourney / main — runtime (1ms, beats 97.80%) memory (43.02mb, beats 61.20%) (26 Dec 2026 22:20 GMT+7). 8787ec2 LeetCodeJourney / main — runtime (7ms, beats 44.25%) memory (46.40mb, beats 20.94%) (26 Dec 2026 22:18 GMT+7). 59adff0 LeetCodeJourney / main — runtime (2ms, beats 5.07%) memory (43.48mb, beats 83.62%) (26 Dec 2026 00:15 GMT+7). fb74d50 LeetCodeJourney / main — runtime (3ms, beats 79.73%) memory (45.12mb, beats 5.75%) (26 Dec 2026 00:13 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -17,12 +17,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 388, PRs 81, Issues 1, Stars 5, Repos 13. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages by repository bytes — Java 51%, TypeScript 33%, CSS 10%, JavaScript 4%, TSQL 1%, Other 1%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 398, PRs 81, Issues 1, Stars 5, Repos 13. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages by repository bytes — Java 49%, TypeScript 35%, CSS 9%, JavaScript 5%, TSQL 1%, Other 1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 548 (Dec 21, 2025 – Dec 25, 2026). Current streak 5d (Dec 21 – Dec 25, 2026). Longest streak 12d (Apr 4 – Apr 15, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 558 (Dec 28, 2025 – Dec 28, 2026). Current streak 0d (No current streak). Longest streak 12d (Apr 4 – Apr 15, 2026)"></picture>
 </p>
 
 <p align="center">
